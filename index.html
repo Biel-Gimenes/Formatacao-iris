@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formatador de Tarefas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <h1>Formatador de Tarefas</h1>
+      <p class="subtitle">Cole uma linha compacta ou a tabela do Excel, formate e copie para colar no Teams.</p>
+    </header>
+
+    <section class="panel">
+      <label for="input">Colar dados</label>
+      <textarea
+        id="input"
+        placeholder="TRABBE-ALTERACAO DE FRASE-3:00#21312312"
+        spellcheck="false"
+      ></textarea>
+      <div class="actions">
+        <button type="button" id="format-btn" class="btn btn-primary">Formatar</button>
+        <button type="button" id="clear-btn" class="btn btn-secondary">Limpar</button>
+      </div>
+    </section>
+
+    <section class="panel">
+      <label for="output">Resultado (pronto para copiar)</label>
+      <textarea id="output" readonly spellcheck="false"></textarea>
+      <div class="actions">
+        <button type="button" id="copy-btn" class="btn btn-primary">Copiar resultado</button>
+      </div>
+      <p id="status" class="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
